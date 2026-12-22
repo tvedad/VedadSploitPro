@@ -6,9 +6,7 @@ The Swiss Army knife for Android — crafted by Team Vedad.
 
 An all-in-one hacking tool written in `Python` to remotely take over Android devices using `ADB`, `scrcpy`, `Nmap`, and `Metasploit-Framework`.
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/Team-Vedad/VedadSploit-Pro)
 ![Python](https://img.shields.io/badge/python-v3.10%2B-blue)
-![GitHub Repo stars](https://img.shields.io/github/stars/Team-Vedad/VedadSploit-Pro?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/Team-Vedad/VedadSploit-Pro?style=social)
 
 </div>
